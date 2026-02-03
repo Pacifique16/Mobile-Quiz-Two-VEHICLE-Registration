@@ -6,6 +6,7 @@ import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
+import com.example.quiz_two.backgroundservice.ServiceManager;
 
 public class CreateCarActivity extends AppCompatActivity {
     private EditText colorEditText, brandEditText, plateNoEditText;
@@ -18,6 +19,7 @@ public class CreateCarActivity extends AppCompatActivity {
 
         initViews();
         setupButtons();
+        ServiceManager.startCarMonitorService(this);
     }
 
     private void initViews() {
