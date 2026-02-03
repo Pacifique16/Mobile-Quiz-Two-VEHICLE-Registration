@@ -1,5 +1,6 @@
 package com.example.quiz_two;
 
+import android.content.Intent;
 import android.graphics.Color;
 import android.os.Bundle;
 import android.view.View;
@@ -8,7 +9,6 @@ import android.widget.ScrollView;
 import android.widget.TextView;
 import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.cardview.widget.CardView;
 import java.util.List;
 
 public class ViewCarsActivity extends AppCompatActivity {
@@ -59,6 +59,18 @@ public class ViewCarsActivity extends AppCompatActivity {
         cardLayout.setPadding(32, 24, 32, 24);
         cardLayout.setBackgroundColor(Color.parseColor("#F5F5F5"));
         
+        // Make card clickable
+        cardLayout.setClickable(true);
+        cardLayout.setOnClickListener(v -> {
+            try {
+                Intent intent = new Intent(ViewCarsActivity.this, CarDetailActivity.class);
+                intent.putExtra("selected_car", car);
+                startActivity(intent);
+            } catch (Exception e) {
+                Toast.makeText(this, "Error opening car details", Toast.LENGTH_SHORT).show();
+            }
+        });
+        
         LinearLayout.LayoutParams cardParams = new LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.WRAP_CONTENT
@@ -83,9 +95,16 @@ public class ViewCarsActivity extends AppCompatActivity {
         plateText.setTextSize(18);
         plateText.setTextColor(Color.DKGRAY);
 
+        TextView tapHint = new TextView(this);
+        tapHint.setText("Tap for details");
+        tapHint.setTextSize(14);
+        tapHint.setTextColor(Color.BLUE);
+        tapHint.setPadding(0, 8, 0, 0);
+
         cardLayout.addView(brandText);
         cardLayout.addView(colorText);
         cardLayout.addView(plateText);
+        cardLayout.addView(tapHint);
         
         carsContainer.addView(cardLayout);
     }
