@@ -9,7 +9,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import com.example.quiz_two.backgroundservice.ServiceManager;
 
 public class CreateCarActivity extends AppCompatActivity {
-    private EditText colorEditText, brandEditText, plateNoEditText;
+    private EditText colorEditText, brandEditText, plateNoEditText, regNoEditText;
     private Button createButton, viewCarsButton;
 
     @Override
@@ -23,6 +23,7 @@ public class CreateCarActivity extends AppCompatActivity {
     }
 
     private void initViews() {
+        regNoEditText = findViewById(R.id.regNoEditText);
         colorEditText = findViewById(R.id.colorEditText);
         brandEditText = findViewById(R.id.brandEditText);
         plateNoEditText = findViewById(R.id.plateNoEditText);
@@ -33,11 +34,12 @@ public class CreateCarActivity extends AppCompatActivity {
     private void setupButtons() {
         createButton.setOnClickListener(v -> {
             try {
+                String regNo = regNoEditText.getText().toString().trim();
                 String color = colorEditText.getText().toString().trim();
                 String brand = brandEditText.getText().toString().trim();
                 String plateNo = plateNoEditText.getText().toString().trim();
 
-                if (color.isEmpty() || brand.isEmpty() || plateNo.isEmpty()) {
+                if (regNo.isEmpty() || color.isEmpty() || brand.isEmpty() || plateNo.isEmpty()) {
                     Toast.makeText(this, "Please fill all fields", Toast.LENGTH_SHORT).show();
                     return;
                 }
@@ -47,7 +49,7 @@ public class CreateCarActivity extends AppCompatActivity {
                     return;
                 }
 
-                Car car = new Car(color, brand, plateNo);
+                Car car = new Car(regNo, color, brand, plateNo);
                 CarManager.getInstance().addCar(car);
                 
                 Toast.makeText(this, "Car registered successfully!", Toast.LENGTH_SHORT).show();
@@ -69,6 +71,7 @@ public class CreateCarActivity extends AppCompatActivity {
     }
 
     private void clearFields() {
+        regNoEditText.setText("");
         colorEditText.setText("");
         brandEditText.setText("");
         plateNoEditText.setText("");

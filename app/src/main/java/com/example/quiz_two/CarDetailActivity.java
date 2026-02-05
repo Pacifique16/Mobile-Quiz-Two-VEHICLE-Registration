@@ -6,7 +6,7 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 
 public class CarDetailActivity extends AppCompatActivity {
-    private TextView brandText, colorText, plateText;
+    private TextView regNoText, brandText, colorText, plateText;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -18,6 +18,7 @@ public class CarDetailActivity extends AppCompatActivity {
     }
 
     private void initViews() {
+        regNoText = findViewById(R.id.regNoText);
         brandText = findViewById(R.id.brandText);
         colorText = findViewById(R.id.colorText);
         plateText = findViewById(R.id.plateText);
@@ -28,6 +29,7 @@ public class CarDetailActivity extends AppCompatActivity {
             Car car = (Car) getIntent().getSerializableExtra("selected_car");
             
             if (car != null) {
+                regNoText.setText("Reg Number: " + car.getRegNo());
                 brandText.setText("Brand: " + car.getBrand());
                 colorText.setText("Color: " + car.getColor());
                 plateText.setText("Plate Number: " + car.getPlateNo());

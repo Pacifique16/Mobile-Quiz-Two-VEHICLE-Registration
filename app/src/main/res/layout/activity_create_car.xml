@@ -17,6 +17,21 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:text="Car Reg Number:"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"
+        android:textColor="@android:color/black" />
+
+    <EditText
+        android:id="@+id/regNoEditText"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="e.g., RAC123K"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         android:text="Enter Color:"
         android:textSize="16sp"
         android:layout_marginBottom="8dp"
