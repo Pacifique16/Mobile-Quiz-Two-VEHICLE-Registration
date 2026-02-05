@@ -90,6 +90,33 @@
         android:layout_height="60dp"
         android:text="View My Cars"
         android:textSize="18sp"
+        android:layout_marginBottom="16dp"
         android:backgroundTint="@android:color/holo_green_dark" />
+
+    <Button
+        android:id="@+id/startServiceButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Start Background services"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@android:color/holo_orange_light" />
+
+    <Button
+        android:id="@+id/stopServiceButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Stop Background services"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@android:color/holo_red_light" />
+
+    <Button
+        android:id="@+id/aucaButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Visit AUCA website"
+        android:textSize="18sp"
+        android:backgroundTint="@android:color/darker_gray" />
 
 </LinearLayout>

@@ -1,6 +1,7 @@
 package com.example.quiz_two;
 
 import android.content.Intent;
+import android.net.Uri;
 import android.os.Bundle;
 import android.widget.Button;
 import android.widget.EditText;
@@ -10,7 +11,7 @@ import com.example.quiz_two.backgroundservice.ServiceManager;
 
 public class CreateCarActivity extends AppCompatActivity {
     private EditText colorEditText, brandEditText, plateNoEditText, regNoEditText;
-    private Button createButton, viewCarsButton;
+    private Button createButton, viewCarsButton, startServiceButton, stopServiceButton, aucaButton;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -29,6 +30,9 @@ public class CreateCarActivity extends AppCompatActivity {
         plateNoEditText = findViewById(R.id.plateNoEditText);
         createButton = findViewById(R.id.createButton);
         viewCarsButton = findViewById(R.id.viewCarsButton);
+        startServiceButton = findViewById(R.id.startServiceButton);
+        stopServiceButton = findViewById(R.id.stopServiceButton);
+        aucaButton = findViewById(R.id.aucaButton);
     }
 
     private void setupButtons() {
@@ -67,6 +71,21 @@ public class CreateCarActivity extends AppCompatActivity {
             } catch (Exception e) {
                 Toast.makeText(this, "Error opening view cars screen", Toast.LENGTH_SHORT).show();
             }
+        });
+
+        startServiceButton.setOnClickListener(v -> {
+            ServiceManager.startCarMonitorService(this);
+            Toast.makeText(this, "Background service started", Toast.LENGTH_SHORT).show();
+        });
+
+        stopServiceButton.setOnClickListener(v -> {
+            ServiceManager.stopCarMonitorService(this);
+            Toast.makeText(this, "Background service stopped", Toast.LENGTH_SHORT).show();
+        });
+
+        aucaButton.setOnClickListener(v -> {
+            Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse("https://auca.ac.rw/"));
+            startActivity(intent);
         });
     }
 
