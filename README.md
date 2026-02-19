@@ -29,7 +29,7 @@ This is an Android application for managing a list of cars. It allows users to r
 
 ## 📝 License
 
-© Copyright 2025 Pacifique Harerimana
+© Copyright 2026 Pacifique Harerimana
 
 This project is for educational purposes as part of AUCA Mobile Programming coursework. Feel free to fork and learn from it, but please give credit where it's due.
 
@@ -49,6 +49,6 @@ AUCA Student - Mobile Programming QUIZ TWO
 
 📧 Contact: [GitHub](https://github.com/Pacifique16)
 
----
 
+##
 *Built with ❤️ for learning and sharing knowledge*
