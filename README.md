@@ -26,10 +26,27 @@ This is an Android application for managing a list of cars. It allows users to r
     *   `backgroundservice/`: Contains the background service for monitoring cars.
 *   `app/src/main/res/`: Contains the resources for the application, including layouts, strings, and other assets.
 
-## Author
+## 📝 License
 
-*   **Name:** Pacifique HARERIMANA
-*   **ID:** 26937
-*   **Course:** Mobile Programming
+© Copyright 2025 Pacifique Harerimana
 
-This project is made for educational purposes.
+This project is for educational purposes as part of AUCA Mobile Programming coursework. Feel free to fork and learn from it, but please give credit where it's due.
+
+---
+
+## ⭐ Show Your Support
+
+**If you found this project helpful or interesting, please consider giving it a star!** 🌟
+
+Your support motivates me to create more educational projects and helps others discover useful resources.
+
+---
+
+### 👨‍💻 Author
+**Pacifique Harerimana**  
+AUCA Student - Mobile Programming QUIZ TWO
+📧 Contact: [GitHub](https://github.com/Pacifique16)
+
+---
+
+*Built with ❤️ for learning and sharing knowledge*
