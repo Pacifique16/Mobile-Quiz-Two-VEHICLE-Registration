@@ -1,4 +1,4 @@
-# QUIZTWO
+# QUIZ TWO
 
 This is an Android application for managing a list of cars. It allows users to register new cars, view a list of registered cars, and see the details of each car.
 
