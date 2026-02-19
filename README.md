@@ -45,6 +45,7 @@ Your support motivates me to create more educational projects and helps others d
 ### 👨‍💻 Author
 **Pacifique Harerimana**  
 AUCA Student - Mobile Programming QUIZ TWO
+
 📧 Contact: [GitHub](https://github.com/Pacifique16)
 
 ---
